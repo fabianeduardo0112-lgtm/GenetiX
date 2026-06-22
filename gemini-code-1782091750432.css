@@ -1,0 +1,87 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 { color: #2c3e50; margin-bottom: 5px; }
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+.padres-flex {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.parent-box {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+select, button {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+button {
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    transition: 0.2s;
+}
+
+button:hover { background-color: #219653; }
+
+.punnett-wrapper {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.punnett-table {
+    border-collapse: collapse;
+    font-size: 1.5rem;
+}
+
+.punnett-table th, .punnett-table td {
+    border: 3px solid #2c3e50;
+    width: 70px;
+    height: 70px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.punnett-table th { background-color: #ecf0f1; }
+.hijo-celda { background-color: #e8f8f5; font-weight: bold; color: #16a085; }
+
+.estadisticas {
+    background: #f9f9f9;
+    padding: 15px;
+    border-left: 5px solid #2980b9;
+    border-radius: 4px;
+}

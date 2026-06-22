@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenetiX - Simulador de Punnett</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🧬 GenetiX</h1>
+        <p>Simulador Interactivo de Herencia Genética (Color de Ojos)</p>
+    </header>
+
+    <main class="container">
+        <section class="selector-section">
+            <h2>Selecciona los Alelos de los Padres</h2>
+            <p><small>A = Marrón (Dominante) | a = Azul (Recesivo)</small></p>
+            
+            <div class="padres-flex">
+                <div class="parent-box">
+                    <label for="madre">Genotipo de la Madre:</label>
+                    <select id="madre">
+                        <option value="AA">AA (Homocigoto Dominante - Ojos Marrones)</option>
+                        <option value="Aa">Aa (Heterocigoto - Ojos Marrones)</option>
+                        <option value="aa">aa (Homocigoto Recesivo - Ojos Azules)</option>
+                    </select>
+                </div>
+
+                <div class="parent-box">
+                    <label for="padre">Genotipo del Padre:</label>
+                    <select id="padre">
+                        <option value="AA">AA (Homocigoto Dominante - Ojos Marrones)</option>
+                        <option value="Aa">Aa (Heterocigoto - Ojos Marrones)</option>
+                        <option value="aa">aa (Homocigoto Recesivo - Ojos Azules)</option>
+                    </select>
+                </div>
+            </div>
+
+            <button onclick="calcularCruze()">🧬 Cruzar Genes</button>
+        </section>
+
+        <section class="results-section">
+            <h2>Cuadro de Punnett Resultante</h2>
+            
+            <div class="punnett-wrapper">
+                <table class="punnett-table">
+                    <tr>
+                        <td></td>
+                        <th id="p-alelo1">-</th>
+                        <th id="p-alelo2">-</th>
+                    </tr>
+                    <tr>
+                        <th id="m-alelo1">-</th>
+                        <td id="c1" class="hijo-celda">-</td>
+                        <td id="c2" class="hijo-celda">-</td>
+                    </tr>
+                    <tr>
+                        <th id="m-alelo2">-</th>
+                        <td id="c3" class="hijo-celda">-</td>
+                        <td id="c4" class="hijo-celda">-</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="estadisticas">
+                <h3>Probabilidades Frecuentes</h3>
+                <p><strong>Fenotipo (Físico):</strong></p>
+                <ul>
+                    <li>Ojos Marrones: <span id="f-marron">0%</span></li>
+                    <li>Ojos Azules: <span id="f-azul">0%</span></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
